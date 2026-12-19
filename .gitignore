@@ -1,0 +1,12 @@
+# Original dataset containing personal information
+data/stat mini project dataset.csv
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+.env
